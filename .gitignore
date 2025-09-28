@@ -1,0 +1,17 @@
+# Ignore as dependências do Node.js
+# Esta pasta pode ter centenas de megabytes e é recriada com "npm install"
+node_modules/
+
+# Ignore o arquivo de variáveis de ambiente
+# Ele contém suas chaves secretas e tokens da API! NUNCA envie este arquivo.
+.env
+
+# Ignore a pasta de código compilado (se você gerar uma)
+dist/
+
+# Ignore logs de erro do NPM
+npm-debug.log
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
